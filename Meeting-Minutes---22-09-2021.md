@@ -10,7 +10,7 @@ TEAM MEMBERS:
 - Matthias Ho (present)
 - Yuchen Huang (present)
 - Lei Zhou (present)
-- Hadi Hawi (absent)
+- Hadi Hawi (present)
 - Christian sfeir (absent)
 
 WHAT WE DISCUSSED AND ACHIEVED DURING THIS MEETING:
