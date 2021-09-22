@@ -1,7 +1,8 @@
 Meeting Date: 22nd September, 2021
 
 Start Time: 1:00 PM, MTL TIME
-End Time: 
+
+End Time: 2:40 PM, MTL TIME
 
 TEAM MEMBERS:
 - Anas Peerzada (present)
@@ -38,6 +39,15 @@ WHAT WE DISCUSSED AND ACHIEVED DURING THIS MEETING:
 * Do pull requests and review them. 
 * Assign pull requests to team members and have them work on it and everyone should participate in overall contributions.
 
+5) Updated READ.ME file with the required contents.
+
+6) Discussed what to do after the meeting and before the deadline
+* Create user-stories for the core features
+* Create some issues (sub-user stories) under the milestone of the next sprint
+* Make meaningful commits to Repo (all of us)
+* Reference a commit with an issue.
+* Do pull requests and review them
+* Assign some pull requests to members
 
 QUESTIONS FOR THE TA:
 * Is the website/app supposed to store the posts or will everything reset once I load the webpage again?
