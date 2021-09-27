@@ -1,4 +1,5 @@
 **Start Time:** 12:00PM Montreal Time
+
 **End Time:** 12:40PM Montreal Time
 
 **SUBJECT OF MEETING:** Discuss a new tech stack for the project
