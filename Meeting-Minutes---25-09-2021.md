@@ -24,6 +24,6 @@ What we achieved during the meeting:
 * Make meaningful commits
 * Everyone should make a meaningful user story
 
-AGENDA FOR NEXT MEETING:
+AFTER MEETING TASKS:
 * Separate each feature into different sprints and put them all into stages
 * Assign workload
