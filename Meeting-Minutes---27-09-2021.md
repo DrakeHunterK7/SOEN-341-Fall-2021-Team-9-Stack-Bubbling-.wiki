@@ -4,6 +4,16 @@
 
 **SUBJECT OF MEETING:** Discuss a new tech stack for the project
 
+
+MEMBERS PRESENT:
+* Lei Zhou | 27291515 
+* Anas Peerzada | 40040127
+* Christian | 40120536
+* Dushaani | 40086993  
+* Vrajesh | 40099091
+* Hadi | 40096690
+
+
 **WHAT WE ACHIEVED DURING THE MEETING:**
 - Finally finalized the final tech stack we'll be using for the project: 
 * For Frontend: HTML and CSS in REACT Environment
