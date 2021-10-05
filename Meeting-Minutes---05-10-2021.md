@@ -1,14 +1,14 @@
 SUBJECT OF MEETING: Discussing task breakdown and assigning tasks to members
 
 MEMBER PRESENT:
-*Lei ZhoU | 27291515
-*Anas Peerzada | 40040127
-*Yuchen Huang | 40110757
-*Matthias | 40066059
-*Christian | 40120536
-*Dushaani | 40086993
-*Vrajesh | 40099091
-*Hadi | 40096690
+* Lei ZhoU | 27291515
+* Anas Peerzada | 40040127
+* Yuchen Huang | 40110757
+* Matthias | 40066059
+* Christian | 40120536
+* Dushaani | 40086993
+* Vrajesh | 40099091
+* Hadi | 40096690
 
 
 **TASK BREAKDOWN**
