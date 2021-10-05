@@ -1,19 +1,19 @@
-<p>[This data structure is subject to change]<\p>
-[If data structure changed, please update in here as well]
-[but for now, design our database & api that way]
+<p>[This data structure is subject to change]</p>
+<p>[If data structure changed, please update in here as well]</p>
+<p>[but for now, design our database & api that way]</p>
 
-[User]
-- Username [Unique String]
-- Password [String]
+<p>[User]</p>
+<p>- Username [Unique String]</p>
+<p>- Password [String]</p>
 
-[Question]
-- Title           [String]
-- Body            [String]
-- Username        [String]
-- Date_Posted     [DateTime]
-- Upvote          [Integer]
-- Downvote        [Integer]
-- List_of_Answer  [List[Answer]]
+<p>[Question]</p>
+<p>- Title           [String]</p>
+<p>- Body            [String]</p>
+<p>- Username        [String]</p>
+<p>- Date_Posted     [DateTime]</p>
+<p>- Upvote          [Integer]</p>
+<p>- Downvote        [Integer]</p>
+<p>- List_of_Answer  [List[Answer]]</p>
 
 [Answer]
 - Body         [String]
