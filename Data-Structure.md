@@ -1,4 +1,4 @@
-[This data structure is subject to change]
+<p>[This data structure is subject to change]<\p>
 [If data structure changed, please update in here as well]
 [but for now, design our database & api that way]
 
