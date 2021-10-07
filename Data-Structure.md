@@ -4,8 +4,10 @@
 <p>.</p>
 <p>.</p>
 <p>[User]</p>
-<p>- Username [Unique String]</p>
-<p>- Password [String]</p>
+<p>- Username  [Unique String]</p>
+<p>- Password  [String]</p>
+<p>- Email     [String]</p>
+<p>- CreatedAt [DateTime]</p>
 <p>.</p>
 <p>[Question]</p>
 <p>- Title           [String]</p>
@@ -22,3 +24,4 @@
 <p>- Date_Posted  [DateTime]</p>
 <p>- Upvote       [Integer]</p>
 <p>- Downvote     [Integer]</p>
+<p>- IsBestAnswer [Boolean]</p>
