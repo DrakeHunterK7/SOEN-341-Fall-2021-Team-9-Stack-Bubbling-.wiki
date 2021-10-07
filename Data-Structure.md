@@ -10,7 +10,7 @@
 <p>- CreatedAt [DateTime]</p>
 <p>.</p>
 <p>[Question]</p>
-<p>- QuestionID     [String]</p>
+<p>- QuestionID      [Unique String]</p>
 <p>- Title           [String]</p>
 <p>- Body            [String]</p>
 <p>- UserID          [String]</p>
@@ -20,7 +20,7 @@
 <p>- List_of_Answer  [List[Answer]]</p>
 <p>.</p>
 <p>[Answer]</p>
-<p>- AnswerID     [String]</p>
+<p>- AnswerID     [Unique String]</p>
 <p>- Body         [String]</p>
 <p>- UserID       [String]</p>
 <p>- Date_Posted  [DateTime]</p>
