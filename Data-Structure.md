@@ -19,8 +19,8 @@
 <p>- Body            [String]</p>
 <p>- UserID          [String]</p>
 <p>- Date_Posted     [DateTime]</p>
-<p>- Upvote          [List[UserID]]</p>
-<p>- Downvote        [List[UserID]]</p>
+<p>- Upvote          [Integer]</p>
+<p>- Downvote        [Integer]]</p>
 <p>- List_of_Answer  [List[Answer]]</p>
 <p>.</p>
 <p>[Answer]</p>
@@ -28,6 +28,6 @@
 <p>- Body         [String]</p>
 <p>- UserID       [String]</p>
 <p>- Date_Posted  [DateTime]</p>
-<p>- Upvote       [List[UserID]]</p>
-<p>- Downvote     [List[UserID]]</p>
+<p>- Upvote       [Integer]</p>
+<p>- Downvote     [Integer]</p>
 <p>- IsBestAnswer [Boolean]</p>
