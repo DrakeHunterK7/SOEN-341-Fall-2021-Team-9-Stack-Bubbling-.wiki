@@ -4,23 +4,25 @@
 <p>.</p>
 <p>.</p>
 <p>[User]</p>
-<p>- Username  [Unique String]</p>
+<p>- UserID    [Unique String]</p>
 <p>- Password  [String]</p>
 <p>- Email     [String]</p>
 <p>- CreatedAt [DateTime]</p>
 <p>.</p>
 <p>[Question]</p>
+<p>- QuestionID     [String]</p>
 <p>- Title           [String]</p>
 <p>- Body            [String]</p>
-<p>- Username        [String]</p>
+<p>- UserID          [String]</p>
 <p>- Date_Posted     [DateTime]</p>
 <p>- Upvote          [Integer]</p>
 <p>- Downvote        [Integer]</p>
 <p>- List_of_Answer  [List[Answer]]</p>
 <p>.</p>
 <p>[Answer]</p>
+<p>- AnswerID     [String]</p>
 <p>- Body         [String]</p>
-<p>- Username     [String]</p>
+<p>- UserID       [String]</p>
 <p>- Date_Posted  [DateTime]</p>
 <p>- Upvote       [Integer]</p>
 <p>- Downvote     [Integer]</p>
