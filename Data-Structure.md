@@ -8,7 +8,7 @@
 <p>- Password  [String]</p>
 <p>- Email     [String]</p>
 <p>- CreatedAt [DateTime]</p>
-<p>- Upvote    [List<QuestionID/AnswerID>]</p>
+<p>- Upvote    [List<<QuestionID/AnswerID>>]</p>
 <p>- Downvote  [List<QuestionID/AnswerID>]</p>
 <p>- Questions [List<QuestionID>]</p>
 <p>- Answers   [List<AnswerID>]</p>
