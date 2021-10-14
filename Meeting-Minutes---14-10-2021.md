@@ -4,12 +4,19 @@ MEETING TIME: 12:20PM to 1PM
 
 ATTENDEES:
 Lei Zhou | 27291515
+
 Anas Peerzada | 40040127  
+
 Yuchen Huang | 40110757
+
 Matthias Ho | 40066059 
+
 Christian Sfeir | 40120536
+
 Dushaani Manickam | 40086993
+
 Vrajesh Patel | 40099091
+
 Hadi Hawi | 40096690
 
 WHAT WE DISCUSSED IN THE MEETING: 
