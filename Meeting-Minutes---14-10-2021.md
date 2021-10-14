@@ -3,6 +3,7 @@ MEETING SUBJECT: Progress Report and Sprint 2 remaining tasks
 MEETING TIME: 12:20PM to 1PM
 
 ATTENDEES:
+
 Lei Zhou | 27291515
 
 Anas Peerzada | 40040127  
