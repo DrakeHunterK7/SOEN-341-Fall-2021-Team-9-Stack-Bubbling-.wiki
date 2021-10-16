@@ -24,15 +24,16 @@
 
 1) Broke down user stories into tasks:
 - We will create 5 main pages: 
-a) Login page
 
-b) Register page
+- a) Login page
 
-c) Question List page (list of all questions posted on the website)
+- b) Register page
 
-d) Question template page (template page for a question - consists of question at the top, followed by all its answers below and finally an answer textbox at the very bottom which allows us to post an answer to this question)
+- c) Question List page (list of all questions posted on the website)
 
-e) Post Question page (page where you can post a question with title text box and body text box, as well as a submit button. Upon pressing submit, the question will be added to database and the page for this new posted question will load)
+- d) Question template page (template page for a question - consists of question at the top, followed by all its answers below and finally an answer textbox at the very bottom which allows us to post an answer to this question)
+
+- e) Post Question page (page where you can post a question with title text box and body text box, as well as a submit button. Upon pressing submit, the question will be added to database and the page for this new posted question will load)
 
 
 2) Figured out backend and database requirements:
