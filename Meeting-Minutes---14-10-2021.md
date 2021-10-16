@@ -20,11 +20,12 @@ Vrajesh Patel | 40099091
 
 Hadi Hawi | 40096690
 
-WHAT WE DISCUSSED IN THE MEETING: 
+WHAT WE ACHIEVED IN THE MEETING: 
 1) Discussed how much of this project is done
 - Frontend knows how the backend works and backend knows how the frontend works
 - Database is partially set up
 - Frontend framework is in place
+
 
 2) Discussed what remaining things need to be done for Sprint 2
 - Assigning proper risk, points to user story tasks
