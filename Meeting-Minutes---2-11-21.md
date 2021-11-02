@@ -4,7 +4,14 @@
 - assign work to teammates in the form of stories
 
 **ATTENDEES:**
-
+* Lei ZhoU | 27291515
+* Anas Peerzada | 40040127
+* Yuchen Huang | 40110757
+* Matthias | 40066059
+* Christian | 40120536
+* Dushaani | 40086993
+* Vrajesh | 40099091
+* Hadi | 40096690
 
 
 
