@@ -17,12 +17,13 @@
 
 
 **WHAT WE DISCUSSED DURING THE MEETING:** 
-- Here's how the tasks will be done 
+- Here's how the tasks will be done and who will do them. 
 1) (Frontend) Load the question list in the backend into frontend (Matthias and Hadi)
 2) (Frontend) Clicking on the question should take us to that question's page (Anas and Vraj)
 3) We should be able to submit the answers to questions on the question page. (Dushaani) 
 4) (Frontend) Add the vote buttons to the answer template boxes. (Christian)
-5) () Pressing the vote buttons should add/remove from vote count. (Yuchen)
+5) Pressing the vote buttons should add/remove from vote count. (Yuchen)
+7) (Mostly Frontend) We should be able to post questions. (Anas and Dushaani)
 6) Travis CI Test cases (all backend people)
 
 
