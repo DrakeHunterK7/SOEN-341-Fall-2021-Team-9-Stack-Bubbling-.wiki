@@ -27,6 +27,6 @@
 6) Travis CI Test cases (all backend people)
 
 
-TO-DO LIST FOR TEAM MEMBERS:
+**AFTER MEETING**:
 1) FOR FRONTEND: LEARN HOW AXIOS WORKS
 2) FOR BACKEND: Set up some Travic CI tests via GitHub and run code through these tests. 
