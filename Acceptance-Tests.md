@@ -25,7 +25,7 @@
 - There is a button on the left answer, which user can click in order to choose the best answer for this question
 - The logo of Best Answer will be shown beside the Answer which indicates the best Answer
 
-#### Story 3: The feature of getting notification once someone votes the relevant answer and question
+#### Story 4: The feature of getting notification once someone votes the relevant answer and question
 
 - Registers an account
 
