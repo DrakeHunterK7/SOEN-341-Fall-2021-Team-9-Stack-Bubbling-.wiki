@@ -14,7 +14,7 @@
 - Clicks an "All Question" button on the top of the page
 - Clicks one of the questions and redirect to the question detail page
 - There are 2 buttons on the left on the question and answer, which users can click in order to vote this question and answer
-- The number of voting where between 2 button will be increment or decrease after user click the upvote or downvote
+- The number of voting where between 2 buttons will be increment or decrease after the user click the upvote or downvote
 
 #### Story 3: The feature of Owner of the question can choose the best answer
 
@@ -27,21 +27,17 @@
 
 #### Story 4: The feature of getting notification once someone votes the relevant answer and question
 
-- Registers an account
+If the following steps are executed in the following order and result in success, then this story will therefore be closed.
 
-- Logs in with the account
-
-- there is a button where on the menu bar, indicate whether having notification or not
-
-- After clicking the notification button, it will be shown the info of the question that someone votes it 
-
-- And there are several scenarios that will trigger this notification system
-
-  1. the owner of the answer will receive notification once someone clicks the uptown or downvote
-  2. the owner of the question will receive notification once someone answers this question 
-
-- By Clicking the info, it will be redirected to the question detail page
-
+- Log in as User 1
+- Go to Post Question and post a new question
+- Go to the All Question page and confirm your new question is there
+- Log out and then Log in as User 2
+- Find User 1's question on the All Questions page and click on it. You should now be on that question's individual page.
+- Upvote the question
+- Downvote the question
+- Log out and Log in as User 1 again.
+- Check the notification bar at the top right. If you see notifications for both User 2's upvote and downvote, then this feature is complete, and therefore this story should be marked closed and complete.
   
 
   
