@@ -4,7 +4,7 @@
 - use camelCase for identifier names (variables and functions).
 - All names start with a letter.
 
-For complex object block statements -- apply for python as well
+###### For complex object block statements -- apply for python as well
 - Put the opening bracket at the end of the first line.
 - Use one space before the opening bracket.
 - Put the closing bracket on a new line, without leading spaces.
