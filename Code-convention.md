@@ -1,6 +1,6 @@
 ##### Javascript
 
-###### General
+###### General naming and variable:
 - use camelCase for identifier names (variables and functions).
 - All names start with a letter.
 
