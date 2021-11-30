@@ -21,7 +21,7 @@
 - All GitHub-related Sprint 4 tasks are also mostly done. More to be completed later on. 
 
 2. Discuss Sprint 4 remaining tasks:
-- We already have 6 test cases written so far. We just need to write 4 more to complete the Sprint 4 requirements. (Assigned to Hadi and Matthias)
+- 10 test cases are already written. However, we will have to write more test cases for the Notifications feature. (Assigned to Hadi and Matthias)
 - Polish the packaging and directories of our entire project to make it more understandable and congruent to how the project actually works. 
 - Name and enforce the coding conventions we used in this project.
 - Write acceptance testing for all user stories in this sprint. 
