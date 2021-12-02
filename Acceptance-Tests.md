@@ -48,7 +48,7 @@ If the following steps are executed in the following order and result in success
 - answer this question
 - Log out and Log in as User 1 again.
 - Check the notification bar at the top right. If you see notifications for both User 2's answers, then click it, and set it as best answer by the button on the left.
-- Log out and then Log in as User 2 again. It should have an notification on the notification page
+- Log out and then Log in as User 2 again. It should have an notification on the notification page.
 
   
 
