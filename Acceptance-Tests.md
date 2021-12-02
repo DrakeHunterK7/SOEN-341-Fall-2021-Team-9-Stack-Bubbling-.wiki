@@ -39,6 +39,16 @@ If the following steps are executed in the following order and result in success
 - Log out and Log in as User 1 again.
 - Check the notification bell icon at the top left. If you see notifications for both User 2's upvote and downvote, then this feature is complete, and therefore this story should be marked closed and complete.
   
+#### Story 5: The feature of getting notification once the owner of this question set your answer as the best answer
+- Log in as User 1
+- Go to Post Question and post a new question
+- Go to the All Question page and confirm your new question is there
+- Log out and then Log in as User 2
+- Find User 1's question on the All Questions page and click on it. You should now be on that question's individual page.
+- answer this question
+- Log out and Log in as User 1 again.
+- Check the notification bar at the top right. If you see notifications for both User 2's answers, then click it, and set it as best answer by the button on the left.
+- Log out and then Log in as User 2 again. It should have an notification on the notification page
 
   
 
