@@ -37,7 +37,7 @@ If the following steps are executed in the following order and result in success
 - Upvote the question
 - Downvote the question
 - Log out and Log in as User 1 again.
-- Check the notification bar at the top right. If you see notifications for both User 2's upvote and downvote, then this feature is complete, and therefore this story should be marked closed and complete.
+- Check the notification bell icon at the top left. If you see notifications for both User 2's upvote and downvote, then this feature is complete, and therefore this story should be marked closed and complete.
   
 
   
